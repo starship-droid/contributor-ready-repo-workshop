@@ -1,6 +1,6 @@
 # Contributor Ready Repo
 
-A workshop and prompt kit for turning your vibe-coded GitHub repo into a contributor-ready open source project.
+A workshop and prompt kit for turning your GitHub repo into a contributor-ready open source project.
 
 > 🎯 **Workshop slides:** https://gamma.app/docs/Making-Your-GitHub-Repo-Contributor-Ready-52jvmdxwp34xzr0
 
